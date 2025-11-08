@@ -1,5 +1,5 @@
 import React from "react";
-
+import Button from "./Button";
 const projects = [
   {
     title: "Notes App",
@@ -102,6 +102,7 @@ export default function App() {
       <footer className="text-center py-6 text-xs text-gray-500">
         © {new Date().getFullYear()} Imran Bhat — Built with React + Tailwind
       </footer>
+      <Button/>
     </div>
   );
 }
